@@ -1,8 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T14:43:59.050907+00:00",
-  "count": 169,
+  "generated_at": "2026-12-03T15:13:06.915967+00:00",
+  "count": 171,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "KAT Construction Services, Inc.",
+      "cik": "0002142104",
+      "filing_id": "s1:0002142104",
+      "form": "S-1/A",
+      "filed": "2026-12-02",
+      "stage": "pre-pricing",
+      "priority": "High",
+      "summary": "New pre-pricing S-1/A candidate entered the researcher queue. Preliminary range: $5.00–$7.00.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm",
+      "detected_at": "2026-12-03T15:13:06.915630+00:00",
+      "new_value": "$5.00–$7.00",
+      "key": "new_prepricing|s1:0002142104|0002142104|2026-12-02|$5.00–$7.00"
+    },
+    {
+      "type": "new_prepricing",
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "cik": "0002160342",
+      "filing_id": "s1:0002160342",
+      "form": "S-1",
+      "filed": "2026-12-02",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm",
+      "detected_at": "2026-12-03T15:13:06.915663+00:00",
+      "key": "new_prepricing|s1:0002160342|0002160342|2026-12-02|"
+    },
     {
       "type": "new_prepricing",
       "company": "Kalohexis, Inc.",

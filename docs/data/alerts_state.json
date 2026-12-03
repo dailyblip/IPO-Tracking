@@ -1,7 +1,46 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:43:59.050825+00:00",
+  "updated_at": "2026-12-03T15:13:06.915914+00:00",
   "items": {
+    "s1:0002146369": {
+      "id": "s1:0002146369",
+      "cik": "0002146369",
+      "company": "Londonla Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-02",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": "$0.10",
+      "priority": "High",
+      "value": 300000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
+    },
+    "s1:0002142104": {
+      "id": "s1:0002142104",
+      "cik": "0002142104",
+      "company": "KAT Construction Services, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-02",
+      "stage": "pre-pricing",
+      "price_range": "$5.00–$7.00",
+      "filing_price": "$5.00–$7.00",
+      "priority": "High",
+      "value": 18000000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm"
+    },
+    "s1:0002160342": {
+      "id": "s1:0002160342",
+      "cik": "0002160342",
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "form": "S-1",
+      "filed": "2026-12-02",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm"
+    },
     "s1:0002135148": {
       "id": "s1:0002135148",
       "cik": "0002135148",
@@ -261,19 +300,6 @@
       "priority": "High",
       "value": 17500000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2084031/000182912626011539/0001829126-26-011539-index.htm"
-    },
-    "s1:0002146369": {
-      "id": "s1:0002146369",
-      "cik": "0002146369",
-      "company": "Londonla Inc.",
-      "form": "S-1/A",
-      "filed": "2026-10-26",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": "$0.10",
-      "priority": "High",
-      "value": 300000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/0001477932-26-006459-index.htm"
     },
     "s1:0002091680": {
       "id": "s1:0002091680",
@@ -1655,6 +1681,27 @@
     }
   },
   "ciks": {
+    "0002146369": {
+      "company": "Londonla Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002146369",
+      "last_filed": "2026-12-02",
+      "missing_runs": 0
+    },
+    "0002142104": {
+      "company": "KAT Construction Services, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002142104",
+      "last_filed": "2026-12-02",
+      "missing_runs": 0
+    },
+    "0002160342": {
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002160342",
+      "last_filed": "2026-12-02",
+      "missing_runs": 0
+    },
     "0002135148": {
       "company": "Kalohexis, Inc.",
       "stage": "pre-pricing",
@@ -1793,13 +1840,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002084031",
       "last_filed": "2026-10-27",
-      "missing_runs": 0
-    },
-    "0002146369": {
-      "company": "Londonla Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002146369",
-      "last_filed": "2026-10-26",
       "missing_runs": 0
     },
     "0002091680": {
