@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T15:13:06.915967+00:00",
-  "count": 171,
+  "generated_at": "2026-12-04T21:22:35.740952+00:00",
+  "count": 172,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "Xiasan Dynasty Co",
+      "cik": "0002149773",
+      "filing_id": "s1:0002149773",
+      "form": "S-1",
+      "filed": "2026-11-17",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/0002149773-26-000012-index.htm",
+      "detected_at": "2026-12-04T21:22:35.740619+00:00",
+      "key": "new_prepricing|s1:0002149773|0002149773|2026-11-17|"
+    },
     {
       "type": "new_prepricing",
       "company": "KAT Construction Services, Inc.",

@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:13:06.915914+00:00",
+  "updated_at": "2026-12-04T21:22:35.740896+00:00",
   "items": {
+    "s1:0001838003": {
+      "id": "s1:0001838003",
+      "cik": "0001838003",
+      "company": "Encore Medical, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-03",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
+    },
     "s1:0002146369": {
       "id": "s1:0002146369",
       "cik": "0002146369",
@@ -158,18 +171,18 @@
       "value": 81340000000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm"
     },
-    "s1:0001838003": {
-      "id": "s1:0001838003",
-      "cik": "0001838003",
-      "company": "Encore Medical, Inc.",
-      "form": "S-1/A",
-      "filed": "2026-11-16",
+    "s1:0002149773": {
+      "id": "s1:0002149773",
+      "cik": "0002149773",
+      "company": "Xiasan Dynasty Co",
+      "form": "S-1",
+      "filed": "2026-11-17",
       "stage": "pre-pricing",
       "price_range": null,
       "filing_price": null,
       "priority": "Medium",
       "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/0001104659-26-128582-index.htm"
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/0002149773-26-000012-index.htm"
     },
     "s1:0001834261": {
       "id": "s1:0001834261",
@@ -1681,6 +1694,13 @@
     }
   },
   "ciks": {
+    "0001838003": {
+      "company": "Encore Medical, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0001838003",
+      "last_filed": "2026-12-03",
+      "missing_runs": 0
+    },
     "0002146369": {
       "company": "Londonla Inc.",
       "stage": "pre-pricing",
@@ -1765,11 +1785,11 @@
       "last_filed": "2026-11-19",
       "missing_runs": 0
     },
-    "0001838003": {
-      "company": "Encore Medical, Inc.",
+    "0002149773": {
+      "company": "Xiasan Dynasty Co",
       "stage": "pre-pricing",
-      "last_filing_id": "s1:0001838003",
-      "last_filed": "2026-11-16",
+      "last_filing_id": "s1:0002149773",
+      "last_filed": "2026-11-17",
       "missing_runs": 0
     },
     "0001834261": {
