@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:23:09.539647+00:00",
-  "count": 172,
+  "generated_at": "2026-12-08T02:09:26.056319+00:00",
+  "count": 174,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "Fidelity NEAR Fund",
+      "cik": "0002166606",
+      "filing_id": "s1:0002166606",
+      "form": "S-1",
+      "filed": "2026-12-04",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/0001193125-26-488249-index.htm",
+      "detected_at": "2026-12-08T02:09:26.055980+00:00",
+      "key": "new_prepricing|s1:0002166606|0002166606|2026-12-04|"
+    },
+    {
+      "type": "new_prepricing",
+      "company": "Fidelity Hyperliquid Fund",
+      "cik": "0002166612",
+      "filing_id": "s1:0002166612",
+      "form": "S-1",
+      "filed": "2026-12-04",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/0001193125-26-488243-index.htm",
+      "detected_at": "2026-12-08T02:09:26.056008+00:00",
+      "key": "new_prepricing|s1:0002166612|0002166612|2026-12-04|"
+    },
     {
       "type": "new_prepricing",
       "company": "Xiasan Dynasty Co",

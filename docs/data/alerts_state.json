@@ -1,7 +1,46 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:23:09.539570+00:00",
+  "updated_at": "2026-12-08T02:09:26.056264+00:00",
   "items": {
+    "s1:0002107904": {
+      "id": "s1:0002107904",
+      "cik": "0002107904",
+      "company": "Libertystream Infrastructure Partners Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-04",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/0001628280-26-077370-index.htm"
+    },
+    "s1:0002166606": {
+      "id": "s1:0002166606",
+      "cik": "0002166606",
+      "company": "Fidelity NEAR Fund",
+      "form": "S-1",
+      "filed": "2026-12-04",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/0001193125-26-488249-index.htm"
+    },
+    "s1:0002166612": {
+      "id": "s1:0002166612",
+      "cik": "0002166612",
+      "company": "Fidelity Hyperliquid Fund",
+      "form": "S-1",
+      "filed": "2026-12-04",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/0001193125-26-488243-index.htm"
+    },
     "s1:0001838003": {
       "id": "s1:0001838003",
       "cik": "0001838003",
@@ -118,19 +157,6 @@
       "priority": "High",
       "value": 33000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/0001213900-26-123702-index.htm"
-    },
-    "s1:0002107904": {
-      "id": "s1:0002107904",
-      "cik": "0002107904",
-      "company": "Libertystream Infrastructure Partners Inc.",
-      "form": "S-1",
-      "filed": "2026-11-23",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/0001628280-26-075512-index.htm"
     },
     "s1:0001973276": {
       "id": "s1:0001973276",
@@ -1694,6 +1720,27 @@
     }
   },
   "ciks": {
+    "0002107904": {
+      "company": "Libertystream Infrastructure Partners Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002107904",
+      "last_filed": "2026-12-04",
+      "missing_runs": 0
+    },
+    "0002166606": {
+      "company": "Fidelity NEAR Fund",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002166606",
+      "last_filed": "2026-12-04",
+      "missing_runs": 0
+    },
+    "0002166612": {
+      "company": "Fidelity Hyperliquid Fund",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002166612",
+      "last_filed": "2026-12-04",
+      "missing_runs": 0
+    },
     "0001838003": {
       "company": "Encore Medical, Inc.",
       "stage": "pre-pricing",
@@ -1755,13 +1802,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0001880995",
       "last_filed": "2026-11-24",
-      "missing_runs": 0
-    },
-    "0002107904": {
-      "company": "Libertystream Infrastructure Partners Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002107904",
-      "last_filed": "2026-11-23",
       "missing_runs": 0
     },
     "0001973276": {
