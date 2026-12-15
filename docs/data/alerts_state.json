@@ -1,19 +1,110 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T09:43:15.280721+00:00",
+  "updated_at": "2026-12-15T10:10:59.397565+00:00",
   "items": {
-    "s1:0002107904": {
-      "id": "s1:0002107904",
-      "cik": "0002107904",
-      "company": "Libertystream Infrastructure Partners Inc.",
+    "s1:0002160342": {
+      "id": "s1:0002160342",
+      "cik": "0002160342",
+      "company": "Fairmount Biotech Opportunities Corp.",
       "form": "S-1/A",
-      "filed": "2026-12-04",
+      "filed": "2026-12-14",
       "stage": "pre-pricing",
       "price_range": null,
       "filing_price": null,
       "priority": "Medium",
       "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/0001628280-26-077370-index.htm"
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm"
+    },
+    "s1:0002045151": {
+      "id": "s1:0002045151",
+      "cik": "0002045151",
+      "company": "Tailored Brands, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-11",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/0001213900-26-128889-index.htm"
+    },
+    "s1:0002049977": {
+      "id": "s1:0002049977",
+      "cik": "0002049977",
+      "company": "Starton Holdings, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-11",
+      "stage": "pre-pricing",
+      "price_range": "$5.00–$7.00",
+      "filing_price": "$5.00–$7.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/0001213900-26-128488-index.htm"
+    },
+    "s1:0002168935": {
+      "id": "s1:0002168935",
+      "cik": "0002168935",
+      "company": "KeySavings Bancorp, Inc.",
+      "form": "S-1",
+      "filed": "2026-12-11",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/0001104659-26-136591-index.htm"
+    },
+    "s1:0002158764": {
+      "id": "s1:0002158764",
+      "cik": "0002158764",
+      "company": "Ja-Lika Corp",
+      "form": "S-1/A",
+      "filed": "2026-12-11",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": "$0.06",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/0001171520-26-000350-index.htm"
+    },
+    "s1:0002162540": {
+      "id": "s1:0002162540",
+      "cik": "0002162540",
+      "company": "American Barrick Gold Corp",
+      "form": "S-1/A",
+      "filed": "2026-12-11",
+      "stage": "pre-pricing",
+      "price_range": "$55.00–$81.00",
+      "filing_price": "$55.00–$81.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm"
+    },
+    "s1:0002135148": {
+      "id": "s1:0002135148",
+      "cik": "0002135148",
+      "company": "Kalohexis, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-09",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226056063/0001493152-26-056063-index.htm"
+    },
+    "s1:0002107904": {
+      "id": "s1:0002107904",
+      "cik": "0002107904",
+      "company": "Libertystream Infrastructure Partners Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-08",
+      "stage": "pre-pricing",
+      "price_range": "$6.00–$8.00",
+      "filing_price": "$6.00–$8.00",
+      "priority": "High",
+      "value": 20000001,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/0001628280-26-077839-index.htm"
     },
     "s1:0002166606": {
       "id": "s1:0002166606",
@@ -79,32 +170,6 @@
       "priority": "High",
       "value": 18000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm"
-    },
-    "s1:0002160342": {
-      "id": "s1:0002160342",
-      "cik": "0002160342",
-      "company": "Fairmount Biotech Opportunities Corp.",
-      "form": "S-1",
-      "filed": "2026-12-02",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm"
-    },
-    "s1:0002135148": {
-      "id": "s1:0002135148",
-      "cik": "0002135148",
-      "company": "Kalohexis, Inc.",
-      "form": "S-1",
-      "filed": "2026-11-25",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/0001493152-26-054198-index.htm"
     },
     "s1:0002166611": {
       "id": "s1:0002166611",
@@ -287,19 +352,6 @@
       "priority": "High",
       "value": 18000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2113640/000157587226000779/0001575872-26-000779-index.htm"
-    },
-    "s1:0002162540": {
-      "id": "s1:0002162540",
-      "cik": "0002162540",
-      "company": "American Barrick Gold Corp",
-      "form": "S-1",
-      "filed": "2026-11-10",
-      "stage": "pre-pricing",
-      "price_range": "$55.00–$81.00",
-      "filing_price": "$55.00–$81.00",
-      "priority": "High",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/0001193125-26-455481-index.htm"
     },
     "0001628280-26-068563": {
       "id": "0001628280-26-068563",
@@ -677,19 +729,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2028464/000162828026059692/0001628280-26-059692-index.htm"
-    },
-    "s1:0002045151": {
-      "id": "s1:0002045151",
-      "cik": "0002045151",
-      "company": "Tailored Brands, Inc.",
-      "form": "S-1/A",
-      "filed": "2026-08-31",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/0001213900-26-095715-index.htm"
     },
     "s1:0001718728": {
       "id": "s1:0001718728",
@@ -1720,11 +1759,60 @@
     }
   },
   "ciks": {
+    "0002160342": {
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002160342",
+      "last_filed": "2026-12-14",
+      "missing_runs": 0
+    },
+    "0002045151": {
+      "company": "Tailored Brands, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002045151",
+      "last_filed": "2026-12-11",
+      "missing_runs": 0
+    },
+    "0002049977": {
+      "company": "Starton Holdings, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002049977",
+      "last_filed": "2026-12-11",
+      "missing_runs": 0
+    },
+    "0002168935": {
+      "company": "KeySavings Bancorp, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002168935",
+      "last_filed": "2026-12-11",
+      "missing_runs": 0
+    },
+    "0002158764": {
+      "company": "Ja-Lika Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002158764",
+      "last_filed": "2026-12-11",
+      "missing_runs": 0
+    },
+    "0002162540": {
+      "company": "American Barrick Gold Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002162540",
+      "last_filed": "2026-12-11",
+      "missing_runs": 0
+    },
+    "0002135148": {
+      "company": "Kalohexis, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002135148",
+      "last_filed": "2026-12-09",
+      "missing_runs": 0
+    },
     "0002107904": {
       "company": "Libertystream Infrastructure Partners Inc.",
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002107904",
-      "last_filed": "2026-12-04",
+      "last_filed": "2026-12-08",
       "missing_runs": 0
     },
     "0002166606": {
@@ -1760,20 +1848,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002142104",
       "last_filed": "2026-12-02",
-      "missing_runs": 0
-    },
-    "0002160342": {
-      "company": "Fairmount Biotech Opportunities Corp.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002160342",
-      "last_filed": "2026-12-02",
-      "missing_runs": 0
-    },
-    "0002135148": {
-      "company": "Kalohexis, Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002135148",
-      "last_filed": "2026-11-25",
       "missing_runs": 0
     },
     "0002166611": {
@@ -1871,13 +1945,6 @@
       "company": "VME Companies, Inc.",
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002113640",
-      "last_filed": "2026-11-10",
-      "missing_runs": 0
-    },
-    "0002162540": {
-      "company": "American Barrick Gold Corp",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002162540",
       "last_filed": "2026-11-10",
       "missing_runs": 0
     },
@@ -2082,13 +2149,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002028464",
       "last_filed": "2026-09-01",
-      "missing_runs": 0
-    },
-    "0002045151": {
-      "company": "Tailored Brands, Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002045151",
-      "last_filed": "2026-08-31",
       "missing_runs": 0
     },
     "0001718728": {
