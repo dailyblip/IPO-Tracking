@@ -1,7 +1,46 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:03:56.217823+00:00",
+  "updated_at": "2026-12-16T06:35:40.642538+00:00",
   "items": {
+    "s1:0001490171": {
+      "id": "s1:0001490171",
+      "cik": "0001490171",
+      "company": "Earlens Corp",
+      "form": "S-1/A",
+      "filed": "2026-12-15",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm"
+    },
+    "s1:0002162540": {
+      "id": "s1:0002162540",
+      "cik": "0002162540",
+      "company": "American Barrick Gold Corp",
+      "form": "S-1/A",
+      "filed": "2026-12-15",
+      "stage": "pre-pricing",
+      "price_range": "$55.00–$81.00",
+      "filing_price": "$55.00–$81.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526497719/0001193125-26-497719-index.htm"
+    },
+    "s1:0001880995": {
+      "id": "s1:0001880995",
+      "cik": "0001880995",
+      "company": "Alopexx, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-15",
+      "stage": "pre-pricing",
+      "price_range": "$10.00–$12.00",
+      "filing_price": "$10.00–$12.00",
+      "priority": "High",
+      "value": 33000000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/0001213900-26-129488-index.htm"
+    },
     "s1:0002160342": {
       "id": "s1:0002160342",
       "cik": "0002160342",
@@ -66,19 +105,6 @@
       "priority": "High",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/0001171520-26-000350-index.htm"
-    },
-    "s1:0002162540": {
-      "id": "s1:0002162540",
-      "cik": "0002162540",
-      "company": "American Barrick Gold Corp",
-      "form": "S-1/A",
-      "filed": "2026-12-11",
-      "stage": "pre-pricing",
-      "price_range": "$55.00–$81.00",
-      "filing_price": "$55.00–$81.00",
-      "priority": "High",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm"
     },
     "s1:0002135148": {
       "id": "s1:0002135148",
@@ -196,32 +222,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2148546/000110465926131695/0001104659-26-131695-index.htm"
-    },
-    "s1:0001490171": {
-      "id": "s1:0001490171",
-      "cik": "0001490171",
-      "company": "Earlens Corp",
-      "form": "S-1",
-      "filed": "2026-11-24",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/0001193125-26-472933-index.htm"
-    },
-    "s1:0001880995": {
-      "id": "s1:0001880995",
-      "cik": "0001880995",
-      "company": "Alopexx, Inc.",
-      "form": "S-1/A",
-      "filed": "2026-11-24",
-      "stage": "pre-pricing",
-      "price_range": "$10.00–$12.00",
-      "filing_price": "$10.00–$12.00",
-      "priority": "High",
-      "value": 33000000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/0001213900-26-123702-index.htm"
     },
     "s1:0001973276": {
       "id": "s1:0001973276",
@@ -1759,6 +1759,27 @@
     }
   },
   "ciks": {
+    "0001490171": {
+      "company": "Earlens Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0001490171",
+      "last_filed": "2026-12-15",
+      "missing_runs": 0
+    },
+    "0002162540": {
+      "company": "American Barrick Gold Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002162540",
+      "last_filed": "2026-12-15",
+      "missing_runs": 0
+    },
+    "0001880995": {
+      "company": "Alopexx, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0001880995",
+      "last_filed": "2026-12-15",
+      "missing_runs": 0
+    },
     "0002160342": {
       "company": "Fairmount Biotech Opportunities Corp.",
       "stage": "pre-pricing",
@@ -1791,13 +1812,6 @@
       "company": "Ja-Lika Corp",
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002158764",
-      "last_filed": "2026-12-11",
-      "missing_runs": 0
-    },
-    "0002162540": {
-      "company": "American Barrick Gold Corp",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002162540",
       "last_filed": "2026-12-11",
       "missing_runs": 0
     },
@@ -1861,20 +1875,6 @@
       "company": "Patriot Mobile Inc.",
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002148546",
-      "last_filed": "2026-11-24",
-      "missing_runs": 0
-    },
-    "0001490171": {
-      "company": "Earlens Corp",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0001490171",
-      "last_filed": "2026-11-24",
-      "missing_runs": 0
-    },
-    "0001880995": {
-      "company": "Alopexx, Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0001880995",
       "last_filed": "2026-11-24",
       "missing_runs": 0
     },
