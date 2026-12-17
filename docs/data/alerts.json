@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:51:51.998942+00:00",
-  "count": 179,
+  "generated_at": "2026-12-17T18:54:37.089359+00:00",
+  "count": 180,
   "alerts": [
+    {
+      "type": "ipo_priced",
+      "company": "LIS Technologies Inc",
+      "cik": "0001973276",
+      "filing_id": "0001493152-26-057152",
+      "form": "424B4",
+      "filed": "2026-12-17",
+      "stage": "priced",
+      "priority": "Medium",
+      "summary": "IPO advanced from pre-pricing monitoring to a filed 424B4.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm",
+      "detected_at": "2026-12-17T18:54:37.088953+00:00",
+      "new_value": "$19M",
+      "key": "ipo_priced|0001493152-26-057152|0001973276|2026-12-17|$19M"
+    },
     {
       "type": "new_prepricing",
       "company": "Starton Holdings, Inc.",

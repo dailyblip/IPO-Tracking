@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T21:51:51.998850+00:00",
+  "updated_at": "2026-12-17T18:54:37.089286+00:00",
   "items": {
+    "0001493152-26-057152": {
+      "id": "0001493152-26-057152",
+      "cik": "0001973276",
+      "company": "LIS Technologies Inc",
+      "form": "424B4",
+      "filed": "2026-12-17",
+      "stage": "priced",
+      "price_range": "5-7",
+      "filing_price": "5-7",
+      "priority": "Medium",
+      "value": 18600000.0,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm"
+    },
     "s1:0001490171": {
       "id": "s1:0001490171",
       "cik": "0001490171",
@@ -222,19 +235,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2148546/000110465926131695/0001104659-26-131695-index.htm"
-    },
-    "s1:0001973276": {
-      "id": "s1:0001973276",
-      "cik": "0001973276",
-      "company": "LIS Technologies Inc",
-      "form": "S-1/A",
-      "filed": "2026-11-20",
-      "stage": "pre-pricing",
-      "price_range": "$5.00–$7.00",
-      "filing_price": "$5.00–$7.00",
-      "priority": "High",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/0001493152-26-053406-index.htm"
     },
     "s1:0002133037": {
       "id": "s1:0002133037",
@@ -1601,6 +1601,19 @@
       "value": 241500000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2079999/000121390025120076/0001213900-25-120076-index.htm"
     },
+    "s1:0001973276": {
+      "id": "s1:0001973276",
+      "cik": "0001973276",
+      "company": "LIS Technologies Inc",
+      "form": "S-1/A",
+      "filed": "2026-11-20",
+      "stage": "pre-pricing",
+      "price_range": "$5.00–$7.00",
+      "filing_price": "$5.00–$7.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/0001493152-26-053406-index.htm"
+    },
     "s1:0002130357": {
       "id": "s1:0002130357",
       "cik": "0002130357",
@@ -1759,6 +1772,13 @@
     }
   },
   "ciks": {
+    "0001973276": {
+      "company": "LIS Technologies Inc",
+      "stage": "priced",
+      "last_filing_id": "0001493152-26-057152",
+      "last_filed": "2026-12-17",
+      "missing_runs": 0
+    },
     "0001490171": {
       "company": "Earlens Corp",
       "stage": "pre-pricing",
@@ -1876,13 +1896,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002148546",
       "last_filed": "2026-11-24",
-      "missing_runs": 0
-    },
-    "0001973276": {
-      "company": "LIS Technologies Inc",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0001973276",
-      "last_filed": "2026-11-20",
       "missing_runs": 0
     },
     "0002133037": {
