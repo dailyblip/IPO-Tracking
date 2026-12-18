@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:54:59.085715+00:00",
-  "count": 180,
+  "generated_at": "2026-12-18T18:29:55.210126+00:00",
+  "count": 182,
   "alerts": [
+    {
+      "type": "priority_escalation",
+      "company": "LIS Technologies Inc",
+      "cik": "0001973276",
+      "filing_id": "0001493152-26-057152",
+      "form": "424B4",
+      "filed": "2026-12-17",
+      "stage": "priced",
+      "priority": "High",
+      "summary": "Research priority increased from Medium to High.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm",
+      "detected_at": "2026-12-18T18:29:55.209708+00:00",
+      "old_value": "Medium",
+      "new_value": "High",
+      "key": "priority_escalation|0001493152-26-057152|0001973276|2026-12-17|High"
+    },
+    {
+      "type": "new_prepricing",
+      "company": "ConsumerDirect, Inc",
+      "cik": "0001569744",
+      "filing_id": "s1:0001569744",
+      "form": "S-1",
+      "filed": "2026-12-17",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
+      "detected_at": "2026-12-18T18:29:55.209731+00:00",
+      "key": "new_prepricing|s1:0001569744|0001569744|2026-12-17|"
+    },
     {
       "type": "ipo_priced",
       "company": "LIS Technologies Inc",

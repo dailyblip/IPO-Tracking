@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:54:59.085621+00:00",
+  "updated_at": "2026-12-18T18:29:55.210047+00:00",
   "items": {
     "0001493152-26-057152": {
       "id": "0001493152-26-057152",
@@ -11,9 +11,22 @@
       "stage": "priced",
       "price_range": "5-7",
       "filing_price": "5-7",
-      "priority": "Medium",
+      "priority": "High",
       "value": 18600000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm"
+    },
+    "s1:0001569744": {
+      "id": "s1:0001569744",
+      "cik": "0001569744",
+      "company": "ConsumerDirect, Inc",
+      "form": "S-1",
+      "filed": "2026-12-17",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm"
     },
     "s1:0001490171": {
       "id": "s1:0001490171",
@@ -1776,6 +1789,13 @@
       "company": "LIS Technologies Inc",
       "stage": "priced",
       "last_filing_id": "0001493152-26-057152",
+      "last_filed": "2026-12-17",
+      "missing_runs": 0
+    },
+    "0001569744": {
+      "company": "ConsumerDirect, Inc",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0001569744",
       "last_filed": "2026-12-17",
       "missing_runs": 0
     },
