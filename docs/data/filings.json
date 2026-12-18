@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:49:57.792123+00:00",
+  "generated_at": "2026-12-18T18:00:45.289345+00:00",
   "source": "SEC EDGAR",
   "filings": [
     {
@@ -368,6 +368,33 @@
         "file_number": "333-299634",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/0001493152-26-052907-index.htm"
       }
+    },
+    {
+      "id": "s1:0001569744",
+      "company": "ConsumerDirect, Inc",
+      "ticker": "",
+      "cik": "0001569744",
+      "accession_no": "0001493152-26-057132",
+      "form": "S-1",
+      "filed": "2026-12-17",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": null,
+      "value_label": "—",
+      "people_count": 0,
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "people": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm"
     },
     {
       "id": "s1:0001490171",

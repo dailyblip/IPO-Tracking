@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:23:00.222193+00:00",
+  "generated_at": "2026-12-18T18:00:45.272309+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "0001493152-26-057132",
+      "company": "ConsumerDirect, Inc",
+      "ticker": "",
+      "cik": "0001569744",
+      "accession_no": "0001493152-26-057132",
+      "form": "S-1",
+      "filed": "2026-12-17",
+      "stage": "Pre-pricing",
+      "priority": "Medium",
+      "price_range": null,
+      "filing_price": null,
+      "ipo_size": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "people_count": 0,
+      "people": [],
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
+      "ownership_source": null
+    },
     {
       "id": "0001193125-26-496491",
       "company": "Earlens Corp",
@@ -9739,6 +9765,7 @@
       "signals": [
         "Registration statement amended — IPO remains pre-pricing",
         "10 named beneficial owners disclosed",
+        "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
