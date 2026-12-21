@@ -1,8 +1,149 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:14:11.859496+00:00",
+  "generated_at": "2026-12-21T21:24:50.809345+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "0001104659-26-139253",
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "cik": "0002160342",
+      "accession_no": "0001104659-26-139253",
+      "form": "424B4",
+      "filed": "2026-12-21",
+      "stage": "Priced",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": "authoritative final 424B4 aggregate IPO price table",
+      "offering_size_confidence": "High",
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": 75000000,
+      "value_label": "$75M",
+      "people_count": 0,
+      "signals": [
+        "Offering priced at $10.00 per share",
+        "No preliminary price range or fixed offering price detected yet",
+        "Final 424B4 supersedes the pre-pricing registration record"
+      ],
+      "people": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm",
+      "pricing_date": "2026-12-17",
+      "offering_price": 10.0
+    },
+    {
+      "id": "s1:0002146369",
+      "company": "Londonla Inc.",
+      "ticker": "",
+      "cik": "0002146369",
+      "accession_no": "0001477932-26-007620",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": "$0.10",
+      "offering_size_source": "primary offering; cover title adjacent to IPO statement",
+      "offering_size_confidence": "High",
+      "primary_offering_shares": 3000000,
+      "secondary_offering_shares": null,
+      "priority": "High",
+      "status": "New",
+      "value": 300000,
+      "value_label": "$300K",
+      "people_count": 1,
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "Fixed offering price disclosed at $0.10 per share",
+        "IPO size disclosed or derived at approximately $300,000",
+        "1 named beneficial owner disclosed"
+      ],
+      "people": [
+        {
+          "name": "Shane Lowry30 N Gould St #62940Sheridan, Wyoming 82801",
+          "shares": null,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Unknown",
+          "ownership_percent": 76.92,
+          "ownership_percent_before": 100.0,
+          "ownership_percent_after": 76.92,
+          "shares_before_ipo": null,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": null
+        }
+      ],
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-18",
+        "accession_no": "0001477932-26-007620",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+      },
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm",
+      "filing_price_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-18",
+        "accession_no": "0001477932-26-007620",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+      }
+    },
+    {
+      "id": "s1:0002153984",
+      "company": "Diagonal Therapeutics, Inc.",
+      "ticker": "DIAG",
+      "cik": "0002153984",
+      "accession_no": "0001193125-26-503343",
+      "form": "S-1",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": null,
+      "value_label": "—",
+      "people_count": 0,
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "people": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm"
+    },
+    {
+      "id": "s1:0002131613",
+      "company": "CoVolt Power, Inc.",
+      "ticker": "KVLT",
+      "cik": "0002131613",
+      "accession_no": "0001193125-26-503441",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": null,
+      "value_label": "—",
+      "people_count": 0,
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "people": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm"
+    },
     {
       "id": "0001493152-26-057152",
       "company": "LIS Technologies Inc",
@@ -644,36 +785,6 @@
       }
     },
     {
-      "id": "0001104659-26-139253",
-      "company": "Fairmount Biotech Opportunities Corp.",
-      "ticker": "FFM",
-      "cik": "0002160342",
-      "accession_no": "0001104659-26-139253",
-      "form": "424B4",
-      "filed": "2026-12-21",
-      "stage": "Priced",
-      "price_range": null,
-      "filing_price": null,
-      "offering_size_source": "authoritative final 424B4 aggregate IPO price table",
-      "offering_size_confidence": "High",
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "priority": "Medium",
-      "status": "New",
-      "value": 75000000,
-      "value_label": "$75M",
-      "people_count": 0,
-      "signals": [
-        "Offering priced at $10.00 per share",
-        "No preliminary price range or fixed offering price detected yet",
-        "Final 424B4 supersedes the pre-pricing registration record"
-      ],
-      "people": [],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm",
-      "pricing_date": "2026-12-17",
-      "offering_price": 10.0
-    },
-    {
       "id": "s1:0002045151",
       "company": "Tailored Brands, Inc.",
       "ticker": "MW",
@@ -1300,63 +1411,6 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
       },
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
-    },
-    {
-      "id": "s1:0002146369",
-      "company": "Londonla Inc.",
-      "ticker": "",
-      "cik": "0002146369",
-      "accession_no": "0001477932-26-007372",
-      "form": "S-1/A",
-      "filed": "2026-12-02",
-      "stage": "Pre-pricing",
-      "price_range": null,
-      "filing_price": "$0.10",
-      "offering_size_source": "primary offering; cover title adjacent to IPO statement",
-      "offering_size_confidence": "High",
-      "primary_offering_shares": 3000000,
-      "secondary_offering_shares": null,
-      "priority": "High",
-      "status": "New",
-      "value": 300000,
-      "value_label": "$300K",
-      "people_count": 1,
-      "signals": [
-        "Registration statement amended — IPO remains pre-pricing",
-        "Fixed offering price disclosed at $0.10 per share",
-        "IPO size disclosed or derived at approximately $300,000",
-        "1 named beneficial owner disclosed"
-      ],
-      "people": [
-        {
-          "name": "Shane Lowry30 N Gould St #62940Sheridan, Wyoming 82801",
-          "shares": null,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Unknown",
-          "ownership_percent": 76.92,
-          "ownership_percent_before": 100.0,
-          "ownership_percent_after": 76.92,
-          "shares_before_ipo": null,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": null
-        }
-      ],
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-02",
-        "accession_no": "0001477932-26-007372",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
-      },
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm",
-      "filing_price_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-02",
-        "accession_no": "0001477932-26-007372",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
-      }
     },
     {
       "id": "s1:0002142104",
@@ -11327,33 +11381,6 @@
         "accession_no": "0002151905-26-000001",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2151905/000215190526000001/0002151905-26-000001-index.htm"
       }
-    },
-    {
-      "id": "s1:0002131613",
-      "company": "CoVolt Power, Inc.",
-      "ticker": "KVLT",
-      "cik": "0002131613",
-      "accession_no": "0001193125-26-361190",
-      "form": "S-1",
-      "filed": "2026-08-21",
-      "stage": "Pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "offering_size_source": null,
-      "offering_size_confidence": null,
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "priority": "Medium",
-      "status": "New",
-      "value": null,
-      "value_label": "—",
-      "people_count": 0,
-      "signals": [
-        "Initial registration statement filed — IPO is pre-pricing",
-        "No preliminary price range or fixed offering price detected yet"
-      ],
-      "people": [],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/0001193125-26-361190-index.htm"
     },
     {
       "id": "0001193125-26-356916",

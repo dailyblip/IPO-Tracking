@@ -1,8 +1,115 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:00:45.272309+00:00",
+  "generated_at": "2026-12-21T21:24:50.788775+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "0001477932-26-007620",
+      "company": "Londonla Inc.",
+      "ticker": "",
+      "cik": "0002146369",
+      "accession_no": "0001477932-26-007620",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "priority": "High",
+      "price_range": null,
+      "filing_price": "$0.10",
+      "ipo_size": 300000,
+      "offering_size_source": "primary offering; cover title adjacent to IPO statement",
+      "offering_size_confidence": "High",
+      "primary_offering_shares": 3000000,
+      "secondary_offering_shares": null,
+      "people_count": 1,
+      "people": [
+        {
+          "name": "Shane Lowry30 N Gould St #62940Sheridan, Wyoming 82801",
+          "shares": null,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Unknown",
+          "ownership_percent": 76.92,
+          "ownership_percent_before": 100.0,
+          "ownership_percent_after": 76.92,
+          "shares_before_ipo": null,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": null
+        }
+      ],
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "Fixed offering price disclosed at $0.10 per share",
+        "IPO size disclosed or derived at approximately $300,000",
+        "1 named beneficial owner disclosed"
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm",
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-18",
+        "accession_no": "0001477932-26-007620",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+      },
+      "filing_price_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-18",
+        "accession_no": "0001477932-26-007620",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+      }
+    },
+    {
+      "id": "0001193125-26-503343",
+      "company": "Diagonal Therapeutics, Inc.",
+      "ticker": "DIAG",
+      "cik": "0002153984",
+      "accession_no": "0001193125-26-503343",
+      "form": "S-1",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "priority": "Medium",
+      "price_range": null,
+      "filing_price": null,
+      "ipo_size": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "people_count": 0,
+      "people": [],
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm",
+      "ownership_source": null
+    },
+    {
+      "id": "0001193125-26-503441",
+      "company": "CoVolt Power, Inc.",
+      "ticker": "KVLT",
+      "cik": "0002131613",
+      "accession_no": "0001193125-26-503441",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "Pre-pricing",
+      "priority": "Medium",
+      "price_range": null,
+      "filing_price": null,
+      "ipo_size": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "people_count": 0,
+      "people": [],
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm",
+      "ownership_source": null
+    },
     {
       "id": "0001493152-26-057132",
       "company": "ConsumerDirect, Inc",
@@ -817,118 +924,6 @@
       }
     },
     {
-      "id": "0001628280-26-077370",
-      "company": "Libertystream Infrastructure Partners Inc.",
-      "ticker": "LSTM",
-      "cik": "0002107904",
-      "accession_no": "0001628280-26-077370",
-      "form": "S-1/A",
-      "filed": "2026-12-04",
-      "stage": "Pre-pricing",
-      "priority": "Medium",
-      "price_range": null,
-      "filing_price": null,
-      "ipo_size": null,
-      "offering_size_source": null,
-      "offering_size_confidence": null,
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "people_count": 6,
-      "people": [
-        {
-          "name": "Alex Wylie",
-          "shares": 628965,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": 6.3,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 628965,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 628965
-        },
-        {
-          "name": "Pathfinder Asset Management Ltd.",
-          "shares": 511357,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Entity",
-          "ownership_percent": null,
-          "ownership_percent_before": 5.1,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 511357,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 511357
-        },
-        {
-          "name": "Morgan Tiernan",
-          "shares": 44869,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": null,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 44869,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 44869
-        },
-        {
-          "name": "Andrew Leslie",
-          "shares": 50000,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": null,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 50000,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 50000
-        },
-        {
-          "name": "Eamon Hurley",
-          "shares": 46909,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": null,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 46909,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 46909
-        },
-        {
-          "name": "John McEwen",
-          "shares": 12000,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": null,
-          "ownership_percent_after": null,
-          "shares_before_ipo": 12000,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 12000
-        }
-      ],
-      "signals": [
-        "Registration statement amended — IPO remains pre-pricing",
-        "No preliminary price range or fixed offering price detected yet",
-        "6 named beneficial owners disclosed"
-      ],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/0001628280-26-077370-index.htm",
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-04",
-        "accession_no": "0001628280-26-077370",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/0001628280-26-077370-index.htm"
-      }
-    },
-    {
       "id": "0001193125-26-488249",
       "company": "Fidelity NEAR Fund",
       "ticker": "",
@@ -1077,61 +1072,6 @@
         "filing_date": "2026-12-03",
         "accession_no": "0001104659-26-134394",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
-      }
-    },
-    {
-      "id": "0001477932-26-007372",
-      "company": "Londonla Inc.",
-      "ticker": "",
-      "cik": "0002146369",
-      "accession_no": "0001477932-26-007372",
-      "form": "S-1/A",
-      "filed": "2026-12-02",
-      "stage": "Pre-pricing",
-      "priority": "High",
-      "price_range": null,
-      "filing_price": "$0.10",
-      "ipo_size": 300000,
-      "offering_size_source": "primary offering; cover title adjacent to IPO statement",
-      "offering_size_confidence": "High",
-      "primary_offering_shares": 3000000,
-      "secondary_offering_shares": null,
-      "people_count": 1,
-      "people": [
-        {
-          "name": "Shane Lowry30 N Gould St #62940Sheridan, Wyoming 82801",
-          "shares": null,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Unknown",
-          "ownership_percent": 76.92,
-          "ownership_percent_before": 100.0,
-          "ownership_percent_after": 76.92,
-          "shares_before_ipo": null,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": null
-        }
-      ],
-      "signals": [
-        "Registration statement amended — IPO remains pre-pricing",
-        "Fixed offering price disclosed at $0.10 per share",
-        "IPO size disclosed or derived at approximately $300,000",
-        "1 named beneficial owner disclosed"
-      ],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm",
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-02",
-        "accession_no": "0001477932-26-007372",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
-      },
-      "filing_price_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-02",
-        "accession_no": "0001477932-26-007372",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
       }
     },
     {
@@ -7901,32 +7841,6 @@
       }
     },
     {
-      "id": "0001193125-26-361190",
-      "company": "CoVolt Power, Inc.",
-      "ticker": "KVLT",
-      "cik": "0002131613",
-      "accession_no": "0001193125-26-361190",
-      "form": "S-1",
-      "filed": "2026-08-21",
-      "stage": "Pre-pricing",
-      "priority": "Medium",
-      "price_range": null,
-      "filing_price": null,
-      "ipo_size": null,
-      "offering_size_source": null,
-      "offering_size_confidence": null,
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "people_count": 0,
-      "people": [],
-      "signals": [
-        "Initial registration statement filed — IPO is pre-pricing",
-        "No preliminary price range or fixed offering price detected yet"
-      ],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/0001193125-26-361190-index.htm",
-      "ownership_source": null
-    },
-    {
       "id": "0001493152-26-038800",
       "company": "Varsal Tech, Inc.",
       "ticker": "VAT",
@@ -9765,6 +9679,7 @@
       "signals": [
         "Registration statement amended — IPO remains pre-pricing",
         "10 named beneficial owners disclosed",
+        "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
