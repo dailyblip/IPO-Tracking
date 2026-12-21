@@ -1,7 +1,59 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:21:58.030984+00:00",
+  "updated_at": "2026-12-21T21:59:13.785114+00:00",
   "items": {
+    "0001104659-26-139253": {
+      "id": "0001104659-26-139253",
+      "cik": "0002160342",
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "form": "424B4",
+      "filed": "2026-12-21",
+      "stage": "priced",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": 75000000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm"
+    },
+    "s1:0002146369": {
+      "id": "s1:0002146369",
+      "cik": "0002146369",
+      "company": "Londonla Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": "$0.10",
+      "priority": "High",
+      "value": 300000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+    },
+    "s1:0002153984": {
+      "id": "s1:0002153984",
+      "cik": "0002153984",
+      "company": "Diagonal Therapeutics, Inc.",
+      "form": "S-1",
+      "filed": "2026-12-18",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm"
+    },
+    "s1:0002131613": {
+      "id": "s1:0002131613",
+      "cik": "0002131613",
+      "company": "CoVolt Power, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-18",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm"
+    },
     "0001493152-26-057152": {
       "id": "0001493152-26-057152",
       "cik": "0001973276",
@@ -66,19 +118,6 @@
       "priority": "High",
       "value": 33000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/0001213900-26-129488-index.htm"
-    },
-    "0001104659-26-139253": {
-      "id": "0001104659-26-139253",
-      "cik": "0002160342",
-      "company": "Fairmount Biotech Opportunities Corp.",
-      "form": "424B4",
-      "filed": "2026-12-21",
-      "stage": "priced",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": 75000000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm"
     },
     "s1:0002045151": {
       "id": "s1:0002045151",
@@ -196,19 +235,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
-    },
-    "s1:0002146369": {
-      "id": "s1:0002146369",
-      "cik": "0002146369",
-      "company": "Londonla Inc.",
-      "form": "S-1/A",
-      "filed": "2026-12-02",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": "$0.10",
-      "priority": "High",
-      "value": 300000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
     },
     "s1:0002142104": {
       "id": "s1:0002142104",
@@ -768,19 +794,6 @@
       "priority": "High",
       "value": 50000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2151905/000215190526000001/0002151905-26-000001-index.htm"
-    },
-    "s1:0002131613": {
-      "id": "s1:0002131613",
-      "cik": "0002131613",
-      "company": "CoVolt Power, Inc.",
-      "form": "S-1",
-      "filed": "2026-08-21",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/0001193125-26-361190-index.htm"
     },
     "0001193125-26-356916": {
       "id": "0001193125-26-356916",
@@ -1798,6 +1811,34 @@
     }
   },
   "ciks": {
+    "0002160342": {
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "stage": "priced",
+      "last_filing_id": "0001104659-26-139253",
+      "last_filed": "2026-12-21",
+      "missing_runs": 0
+    },
+    "0002146369": {
+      "company": "Londonla Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002146369",
+      "last_filed": "2026-12-18",
+      "missing_runs": 0
+    },
+    "0002153984": {
+      "company": "Diagonal Therapeutics, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002153984",
+      "last_filed": "2026-12-18",
+      "missing_runs": 0
+    },
+    "0002131613": {
+      "company": "CoVolt Power, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002131613",
+      "last_filed": "2026-12-18",
+      "missing_runs": 0
+    },
     "0001973276": {
       "company": "LIS Technologies Inc",
       "stage": "priced",
@@ -1831,13 +1872,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0001880995",
       "last_filed": "2026-12-15",
-      "missing_runs": 0
-    },
-    "0002160342": {
-      "company": "Fairmount Biotech Opportunities Corp.",
-      "stage": "priced",
-      "last_filing_id": "0001104659-26-139253",
-      "last_filed": "2026-12-21",
       "missing_runs": 0
     },
     "0002045151": {
@@ -1901,13 +1935,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0001838003",
       "last_filed": "2026-12-03",
-      "missing_runs": 0
-    },
-    "0002146369": {
-      "company": "Londonla Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002146369",
-      "last_filed": "2026-12-02",
       "missing_runs": 0
     },
     "0002142104": {
@@ -2209,13 +2236,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002151905",
       "last_filed": "2026-08-31",
-      "missing_runs": 0
-    },
-    "0002131613": {
-      "company": "CoVolt Power, Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002131613",
-      "last_filed": "2026-08-21",
       "missing_runs": 0
     },
     "0002132582": {

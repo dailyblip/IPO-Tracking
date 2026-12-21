@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:21:58.031044+00:00",
-  "count": 183,
+  "generated_at": "2026-12-21T21:59:13.785204+00:00",
+  "count": 184,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "Diagonal Therapeutics, Inc.",
+      "cik": "0002153984",
+      "filing_id": "s1:0002153984",
+      "form": "S-1",
+      "filed": "2026-12-18",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm",
+      "detected_at": "2026-12-21T21:59:13.784773+00:00",
+      "key": "new_prepricing|s1:0002153984|0002153984|2026-12-18|"
+    },
     {
       "type": "ipo_priced",
       "company": "Fairmount Biotech Opportunities Corp.",
