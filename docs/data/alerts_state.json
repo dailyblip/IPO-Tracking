@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:30:26.120145+00:00",
+  "updated_at": "2026-12-21T21:21:58.030984+00:00",
   "items": {
     "0001493152-26-057152": {
       "id": "0001493152-26-057152",
@@ -11,7 +11,7 @@
       "stage": "priced",
       "price_range": "5-7",
       "filing_price": "5-7",
-      "priority": "High",
+      "priority": "Medium",
       "value": 18600000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm"
     },
@@ -67,18 +67,18 @@
       "value": 33000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/0001213900-26-129488-index.htm"
     },
-    "s1:0002160342": {
-      "id": "s1:0002160342",
+    "0001104659-26-139253": {
+      "id": "0001104659-26-139253",
       "cik": "0002160342",
       "company": "Fairmount Biotech Opportunities Corp.",
-      "form": "S-1/A",
-      "filed": "2026-12-14",
-      "stage": "pre-pricing",
+      "form": "424B4",
+      "filed": "2026-12-21",
+      "stage": "priced",
       "price_range": null,
       "filing_price": null,
       "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm"
+      "value": 75000000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm"
     },
     "s1:0002045151": {
       "id": "s1:0002045151",
@@ -1614,6 +1614,19 @@
       "value": 241500000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2079999/000121390025120076/0001213900-25-120076-index.htm"
     },
+    "s1:0002160342": {
+      "id": "s1:0002160342",
+      "cik": "0002160342",
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "form": "S-1/A",
+      "filed": "2026-12-14",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm"
+    },
     "s1:0001973276": {
       "id": "s1:0001973276",
       "cik": "0001973276",
@@ -1822,9 +1835,9 @@
     },
     "0002160342": {
       "company": "Fairmount Biotech Opportunities Corp.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002160342",
-      "last_filed": "2026-12-14",
+      "stage": "priced",
+      "last_filing_id": "0001104659-26-139253",
+      "last_filed": "2026-12-21",
       "missing_runs": 0
     },
     "0002045151": {
