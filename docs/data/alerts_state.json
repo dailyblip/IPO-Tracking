@@ -1,7 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T19:29:41.022035+00:00",
+  "updated_at": "2026-12-23T20:03:48.165583+00:00",
   "items": {
+    "s1:0002108686": {
+      "id": "s1:0002108686",
+      "cik": "0002108686",
+      "company": "CloudDepots Holdings Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-22",
+      "stage": "pre-pricing",
+      "price_range": "$5.00–$6.00",
+      "filing_price": "$5.00–$6.00",
+      "priority": "High",
+      "value": 16500000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm"
+    },
+    "s1:0002150122": {
+      "id": "s1:0002150122",
+      "cik": "0002150122",
+      "company": "Talyxor Corp",
+      "form": "S-1/A",
+      "filed": "2026-12-21",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm"
+    },
     "0001104659-26-139253": {
       "id": "0001104659-26-139253",
       "cik": "0002160342",
@@ -353,19 +379,6 @@
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/0001171520-26-000334-index.htm"
     },
-    "s1:0002108686": {
-      "id": "s1:0002108686",
-      "cik": "0002108686",
-      "company": "CloudDepots Holdings Inc.",
-      "form": "S-1",
-      "filed": "2026-11-13",
-      "stage": "pre-pricing",
-      "price_range": "$5.00–$6.00",
-      "filing_price": "$5.00–$6.00",
-      "priority": "High",
-      "value": 16500000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/0001213900-26-119865-index.htm"
-    },
     "s1:0002108671": {
       "id": "s1:0002108671",
       "cik": "0002108671",
@@ -521,19 +534,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026111162/0001213900-26-111162-index.htm"
-    },
-    "s1:0002150122": {
-      "id": "s1:0002150122",
-      "cik": "0002150122",
-      "company": "Talyxor Corp",
-      "form": "S-1",
-      "filed": "2026-10-16",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/0002150122-26-000004-index.htm"
     },
     "s1:0002136571": {
       "id": "s1:0002136571",
@@ -1811,6 +1811,20 @@
     }
   },
   "ciks": {
+    "0002108686": {
+      "company": "CloudDepots Holdings Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002108686",
+      "last_filed": "2026-12-22",
+      "missing_runs": 0
+    },
+    "0002150122": {
+      "company": "Talyxor Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002150122",
+      "last_filed": "2026-12-21",
+      "missing_runs": 0
+    },
     "0002160342": {
       "company": "Fairmount Biotech Opportunities Corp.",
       "stage": "priced",
@@ -2000,13 +2014,6 @@
       "last_filed": "2026-11-13",
       "missing_runs": 0
     },
-    "0002108686": {
-      "company": "CloudDepots Holdings Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002108686",
-      "last_filed": "2026-11-13",
-      "missing_runs": 0
-    },
     "0002108671": {
       "company": "Rothe Development, Inc.",
       "stage": "pre-pricing",
@@ -2089,13 +2096,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0002142855",
       "last_filed": "2026-10-21",
-      "missing_runs": 0
-    },
-    "0002150122": {
-      "company": "Talyxor Corp",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002150122",
-      "last_filed": "2026-10-16",
       "missing_runs": 0
     },
     "0002136571": {
