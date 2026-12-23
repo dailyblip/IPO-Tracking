@@ -1,8 +1,167 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T18:59:39.989935+00:00",
+  "generated_at": "2026-12-23T19:32:46.986553+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "s1:0002108686",
+      "company": "CloudDepots Holdings Inc.",
+      "ticker": "CDPS",
+      "cik": "0002108686",
+      "accession_no": "0001213900-26-131996",
+      "form": "S-1/A",
+      "filed": "2026-12-22",
+      "stage": "Pre-pricing",
+      "price_range": "$5.00–$6.00",
+      "filing_price": "$5.00–$6.00",
+      "offering_size_source": "primary offering; cover share title; explicit issuer-only cover statement matches total",
+      "offering_size_confidence": "High",
+      "primary_offering_shares": 3000000,
+      "secondary_offering_shares": null,
+      "priority": "High",
+      "status": "New",
+      "value": 16500000,
+      "value_label": "$16M",
+      "people_count": 5,
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "IPO size disclosed or derived at approximately $16,500,000",
+        "5 named beneficial owners disclosed",
+        "Preliminary offering range disclosed at $5.00–$6.00"
+      ],
+      "people": [
+        {
+          "name": "Nongwang Lai",
+          "shares": 2643375,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": 9.88,
+          "ownership_percent_before": 11.13,
+          "ownership_percent_after": 9.88,
+          "shares_before_ipo": 2643375,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 2643375
+        },
+        {
+          "name": "Hongkai Wang",
+          "shares": 2568563,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": 9.6,
+          "ownership_percent_before": 10.82,
+          "ownership_percent_after": 9.6,
+          "shares_before_ipo": 2568563,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 2568563
+        },
+        {
+          "name": "Jialin Wu",
+          "shares": 7122863,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": 26.63,
+          "ownership_percent_before": 29.99,
+          "ownership_percent_after": 26.63,
+          "shares_before_ipo": 7122863,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 7122863
+        },
+        {
+          "name": "Haotech LLC",
+          "shares": 5118363,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Entity",
+          "ownership_percent": 19.13,
+          "ownership_percent_before": 21.55,
+          "ownership_percent_after": 19.13,
+          "shares_before_ipo": 5118363,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 5118363
+        },
+        {
+          "name": "Avarosan LLC",
+          "shares": 1995000,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Entity",
+          "ownership_percent": 7.46,
+          "ownership_percent_before": 8.4,
+          "ownership_percent_after": 7.46,
+          "shares_before_ipo": 1995000,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 1995000
+        }
+      ],
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-22",
+        "accession_no": "0001213900-26-131996",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm"
+      },
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm",
+      "filing_price_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-22",
+        "accession_no": "0001213900-26-131996",
+        "file_number": "333-300050",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm"
+      }
+    },
+    {
+      "id": "s1:0002150122",
+      "company": "Talyxor Corp",
+      "ticker": "",
+      "cik": "0002150122",
+      "accession_no": "0002150122-26-000006",
+      "form": "S-1/A",
+      "filed": "2026-12-21",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": null,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": null,
+      "value_label": "—",
+      "people_count": 1,
+      "signals": [
+        "Registration statement amended — IPO remains pre-pricing",
+        "1 named beneficial owner disclosed",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "people": [
+        {
+          "name": "Common Stock",
+          "shares": 100,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": null,
+          "ownership_percent_before": null,
+          "ownership_percent_after": null,
+          "shares_before_ipo": null,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 100
+        }
+      ],
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1/A",
+        "filing_date": "2026-12-21",
+        "accession_no": "0002150122-26-000006",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm"
+      },
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm"
+    },
     {
       "id": "0001104659-26-139253",
       "company": "Fairmount Biotech Opportunities Corp.",
@@ -2565,116 +2724,6 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/0001171520-26-000334-index.htm"
       },
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/0001171520-26-000334-index.htm"
-    },
-    {
-      "id": "s1:0002108686",
-      "company": "CloudDepots Holdings Inc.",
-      "ticker": "",
-      "cik": "0002108686",
-      "accession_no": "0001213900-26-119865",
-      "form": "S-1",
-      "filed": "2026-11-13",
-      "stage": "Pre-pricing",
-      "price_range": "$5.00–$6.00",
-      "filing_price": "$5.00–$6.00",
-      "offering_size_source": "primary offering; cover share title; explicit issuer-only cover statement matches total",
-      "offering_size_confidence": "High",
-      "primary_offering_shares": 3000000,
-      "secondary_offering_shares": null,
-      "priority": "High",
-      "status": "New",
-      "value": 16500000,
-      "value_label": "$16M",
-      "people_count": 5,
-      "signals": [
-        "Initial registration statement filed — IPO is pre-pricing",
-        "IPO size disclosed or derived at approximately $16,500,000",
-        "5 named beneficial owners disclosed",
-        "Preliminary offering range disclosed at $5.00–$6.00"
-      ],
-      "people": [
-        {
-          "name": "Nongwang Lai",
-          "shares": 2643375,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": 9.88,
-          "ownership_percent_before": 11.13,
-          "ownership_percent_after": 9.88,
-          "shares_before_ipo": 2643375,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 2643375
-        },
-        {
-          "name": "Hongkai Wang",
-          "shares": 2568563,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": 9.6,
-          "ownership_percent_before": 10.82,
-          "ownership_percent_after": 9.6,
-          "shares_before_ipo": 2568563,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 2568563
-        },
-        {
-          "name": "Jialin Wu",
-          "shares": 7122863,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": 26.63,
-          "ownership_percent_before": 29.99,
-          "ownership_percent_after": 26.63,
-          "shares_before_ipo": 7122863,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 7122863
-        },
-        {
-          "name": "Haotech LLC",
-          "shares": 5118363,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Entity",
-          "ownership_percent": 19.13,
-          "ownership_percent_before": 21.55,
-          "ownership_percent_after": 19.13,
-          "shares_before_ipo": 5118363,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 5118363
-        },
-        {
-          "name": "Avarosan LLC",
-          "shares": 1995000,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Entity",
-          "ownership_percent": 7.46,
-          "ownership_percent_before": 8.4,
-          "ownership_percent_after": 7.46,
-          "shares_before_ipo": 1995000,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 1995000
-        }
-      ],
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1",
-        "filing_date": "2026-11-13",
-        "accession_no": "0001213900-26-119865",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/0001213900-26-119865-index.htm"
-      },
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/0001213900-26-119865-index.htm",
-      "filing_price_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1",
-        "filing_date": "2026-11-13",
-        "accession_no": "0001213900-26-119865",
-        "file_number": "333-300050",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/0001213900-26-119865-index.htm"
-      }
     },
     {
       "id": "s1:0002108671",
@@ -5783,55 +5832,6 @@
       ],
       "people": [],
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026111162/0001213900-26-111162-index.htm"
-    },
-    {
-      "id": "s1:0002150122",
-      "company": "Talyxor Corp",
-      "ticker": "",
-      "cik": "0002150122",
-      "accession_no": "0002150122-26-000004",
-      "form": "S-1",
-      "filed": "2026-10-16",
-      "stage": "Pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "offering_size_source": null,
-      "offering_size_confidence": null,
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "priority": "Medium",
-      "status": "New",
-      "value": null,
-      "value_label": "—",
-      "people_count": 1,
-      "signals": [
-        "Initial registration statement filed — IPO is pre-pricing",
-        "1 named beneficial owner disclosed",
-        "No preliminary price range or fixed offering price detected yet"
-      ],
-      "people": [
-        {
-          "name": "Common Stock",
-          "shares": 100,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Individual",
-          "ownership_percent": null,
-          "ownership_percent_before": null,
-          "ownership_percent_after": null,
-          "shares_before_ipo": null,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": 100
-        }
-      ],
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1",
-        "filing_date": "2026-10-16",
-        "accession_no": "0002150122-26-000004",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/0002150122-26-000004-index.htm"
-      },
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/0002150122-26-000004-index.htm"
     },
     {
       "id": "s1:0002136571",
