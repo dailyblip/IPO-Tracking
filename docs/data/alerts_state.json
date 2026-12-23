@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:59:13.785114+00:00",
+  "updated_at": "2026-12-23T19:29:41.022035+00:00",
   "items": {
     "0001104659-26-139253": {
       "id": "0001104659-26-139253",
@@ -12,7 +12,7 @@
       "price_range": null,
       "filing_price": null,
       "priority": "Medium",
-      "value": 75000000,
+      "value": 75000000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm"
     },
     "s1:0002146369": {
