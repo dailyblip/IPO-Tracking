@@ -1,7 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T20:03:48.165583+00:00",
+  "updated_at": "2026-12-24T19:22:23.394932+00:00",
   "items": {
+    "s1:0002141583": {
+      "id": "s1:0002141583",
+      "cik": "0002141583",
+      "company": "Rezera Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-23",
+      "stage": "pre-pricing",
+      "price_range": "$11.00–$13.00",
+      "filing_price": "$11.00–$13.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/0001104659-26-140673-index.htm"
+    },
+    "s1:0002107094": {
+      "id": "s1:0002107094",
+      "cik": "0002107094",
+      "company": "ReadySpaces Industrial Growth Partners, Inc.",
+      "form": "S-1",
+      "filed": "2026-12-23",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/0001213900-26-132380-index.htm"
+    },
     "s1:0002108686": {
       "id": "s1:0002108686",
       "cik": "0002108686",
@@ -508,19 +534,6 @@
       "priority": "High",
       "value": 18000000,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1900851/000149315226048068/0001493152-26-048068-index.htm"
-    },
-    "s1:0002141583": {
-      "id": "s1:0002141583",
-      "cik": "0002141583",
-      "company": "Rezera Inc.",
-      "form": "S-1",
-      "filed": "2026-10-21",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926117853/0001104659-26-117853-index.htm"
     },
     "s1:0002142855": {
       "id": "s1:0002142855",
@@ -1811,6 +1824,20 @@
     }
   },
   "ciks": {
+    "0002141583": {
+      "company": "Rezera Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002141583",
+      "last_filed": "2026-12-23",
+      "missing_runs": 0
+    },
+    "0002107094": {
+      "company": "ReadySpaces Industrial Growth Partners, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002107094",
+      "last_filed": "2026-12-23",
+      "missing_runs": 0
+    },
     "0002108686": {
       "company": "CloudDepots Holdings Inc.",
       "stage": "pre-pricing",
@@ -2082,13 +2109,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0001900851",
       "last_filed": "2026-10-22",
-      "missing_runs": 0
-    },
-    "0002141583": {
-      "company": "Rezera Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002141583",
-      "last_filed": "2026-10-21",
       "missing_runs": 0
     },
     "0002142855": {
