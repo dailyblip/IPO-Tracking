@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:57:31.271748+00:00",
+  "generated_at": "2026-12-25T18:42:23.372608+00:00",
   "source": "SEC EDGAR",
   "filings": [
     {
@@ -543,7 +543,7 @@
       "filing_price": "5-7",
       "offering_price": 6.0,
       "current_price": 9.84,
-      "price_updated": "2026-12-24T18:06:04+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "NEW YORK, NY",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-06-13",
@@ -711,7 +711,7 @@
           "shares_before_ipo": 130600,
           "shares_sold_ipo": null,
           "shares_after_ipo": 130600,
-          "stanford_source": "OpenAI research returned an invalid grading payload; defaulted to 0. Raw: ",
+          "stanford_source": "OpenAI research returned an invalid grading payload; defaulted to 0. Raw: {\n  \"grade\": 0,\n  \"confirmed\": false,\n  \"justification\": \"The LIS Technologies SEC prospectus identifies this Ewurama Rhule as the company's",
           "ipo_value": 783600.0,
           "liquid_shares": null,
           "liquid_value": null,
@@ -2079,8 +2079,8 @@
       "offering_size_confidence": "High",
       "filing_price": "70-78",
       "offering_price": 83.0,
-      "current_price": 157.11,
-      "price_updated": "2026-12-24T18:10:03+00:00",
+      "current_price": 157.08,
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "SAN FRANCISCO, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-05-17",
@@ -2141,7 +2141,7 @@
         {
           "name": "Dario Amodei",
           "shares": 237259602.0,
-          "cash_value": 37275856070.22,
+          "cash_value": 37268738282.16,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2185,7 +2185,7 @@
         {
           "name": "Shares subject to voting proxies",
           "shares": 4621120.0,
-          "cash_value": 726024163.2,
+          "cash_value": 725885529.6,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2229,7 +2229,7 @@
         {
           "name": "Total",
           "shares": 241880722.0,
-          "cash_value": 38001880233.42,
+          "cash_value": 37994623811.76,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2273,7 +2273,7 @@
         {
           "name": "Daniela Amodei",
           "shares": 238030562.0,
-          "cash_value": 37396981595.82,
+          "cash_value": 37389840678.96,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2317,7 +2317,7 @@
         {
           "name": "Krishna Rao",
           "shares": 9497900.0,
-          "cash_value": 1492215069.0,
+          "cash_value": 1491930132.0,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2361,7 +2361,7 @@
         {
           "name": "Reed Hastings",
           "shares": 9410.0,
-          "cash_value": 1478405.1,
+          "cash_value": 1478122.8,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2405,7 +2405,7 @@
         {
           "name": "Christopher Liddell",
           "shares": 9410.0,
-          "cash_value": 1478405.1,
+          "cash_value": 1478122.8,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2449,7 +2449,7 @@
         {
           "name": "Vas Narasimhan",
           "shares": 176050.0,
-          "cash_value": 27659215.5,
+          "cash_value": 27653934.0,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2493,7 +2493,7 @@
         {
           "name": "Long-Term Benefit Trust",
           "shares": 1.0,
-          "cash_value": 157.11,
+          "cash_value": 157.08,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2537,7 +2537,7 @@
         {
           "name": "Founder LLC",
           "shares": 1.0,
-          "cash_value": 157.11,
+          "cash_value": 157.08,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2581,7 +2581,7 @@
         {
           "name": "Tom Brown",
           "shares": 240794662.0,
-          "cash_value": 37831249346.82,
+          "cash_value": 37824025506.96,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2625,7 +2625,7 @@
         {
           "name": "Jack Clark",
           "shares": 238893462.0,
-          "cash_value": 37532551814.82,
+          "cash_value": 37525385010.96,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2669,7 +2669,7 @@
         {
           "name": "Jared Kaplan",
           "shares": 238972792.0,
-          "cash_value": 37545015351.12,
+          "cash_value": 37537846167.36,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2713,7 +2713,7 @@
         {
           "name": "Sam McCandlish",
           "shares": 240005472.0,
-          "cash_value": 37707259705.92,
+          "cash_value": 37700059541.76,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -2757,7 +2757,7 @@
         {
           "name": "Christopher Olah",
           "shares": 239504042.0,
-          "cash_value": 37628480038.62,
+          "cash_value": 37621294917.36,
           "stanford_university_bio": false,
           "lockup_end_date": "2027-05-17",
           "lockup_scope": "holder-mapped",
@@ -3134,7 +3134,7 @@
       "filing_price": "15-17",
       "offering_price": 16.0,
       "current_price": 15.05,
-      "price_updated": "2026-12-24T18:03:40+00:00",
+      "price_updated": "2026-12-24T20:36:57+00:00",
       "location": "BOSTON, MA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-04-27",
@@ -4874,7 +4874,7 @@
       "filing_price": "16-18",
       "offering_price": 18.0,
       "current_price": 46.83,
-      "price_updated": "2026-12-24T18:00:00+00:00",
+      "price_updated": "2026-12-24T18:20:33+00:00",
       "location": "SOUTH SAN FRANCISCO, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-04-20",
@@ -6505,7 +6505,7 @@
       "filing_price": "15-17",
       "offering_price": 16.0,
       "current_price": 21.77,
-      "price_updated": "2026-12-24T18:02:25+00:00",
+      "price_updated": "2026-12-24T19:54:37+00:00",
       "location": "SAN DIEGO, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-04-12",
@@ -11443,7 +11443,7 @@
       "filing_price": "19-22",
       "offering_price": 17.5,
       "current_price": 16.67,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Falls Church, VA",
       "location_source": "S-1 principal executive office",
       "lockup_end_date": "2027-02-14",
@@ -13599,7 +13599,7 @@
       "filing_price": "11-13",
       "offering_price": 13.0,
       "current_price": 18.59,
-      "price_updated": "2026-12-24T18:00:00+00:00",
+      "price_updated": "2026-12-24T18:14:39+00:00",
       "location": "RALEIGH, NC",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-02-07",
@@ -17005,7 +17005,7 @@
       "filing_price": "21-25",
       "offering_price": 23.0,
       "current_price": 18.19,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Tinton Falls, NJ",
       "location_source": "424B4 principal executive office",
       "lockup_end_date": "2027-01-25",
@@ -18243,7 +18243,7 @@
       "filing_price": "15-17",
       "offering_price": 15.0,
       "current_price": 14.86,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "VERNON, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-01-25",
@@ -18747,7 +18747,7 @@
       "filing_price": "13-15",
       "offering_price": 15.0,
       "current_price": 12.88,
-      "price_updated": "2026-12-24T18:00:00+00:00",
+      "price_updated": "2026-12-24T20:19:34+00:00",
       "location": "ALAMEDA, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-01-19",
@@ -19413,7 +19413,7 @@
       "filing_price": "18-21",
       "offering_price": 15.0,
       "current_price": 7.69,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "OAK RIDGE, TN",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2027-01-11",
@@ -20064,7 +20064,7 @@
       "filing_price": "23-27",
       "offering_price": 21.0,
       "current_price": 17.62,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Coppell, TX",
       "location_source": "S-1 principal executive office",
       "lockup_end_date": "2027-01-11",
@@ -20376,7 +20376,7 @@
       "filing_price": "24-26",
       "offering_price": 25.0,
       "current_price": 16.12,
-      "price_updated": "2026-12-24T18:08:56+00:00",
+      "price_updated": "2026-12-24T20:10:51+00:00",
       "location": "SAN FRANCISCO, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2026-12-07",
@@ -20923,7 +20923,7 @@
       "filing_price": "19-22",
       "offering_price": 16.0,
       "current_price": 7.96,
-      "price_updated": "2026-12-24T18:00:00+00:00",
+      "price_updated": "2026-12-24T18:49:23+00:00",
       "location": "Fort Lauderdale, FL",
       "location_source": "S-1 principal executive office",
       "lockup_end_date": "2026-12-27",
@@ -22102,7 +22102,7 @@
       "filing_price": "14-16",
       "offering_price": 12.5,
       "current_price": 12.23,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Raleigh, NC",
       "location_source": "424B4 principal executive office",
       "lockup_end_date": "2026-12-14",
@@ -22173,7 +22173,7 @@
       "filing_price": "135",
       "offering_price": 135.0,
       "current_price": 155.18,
-      "price_updated": "2026-12-24T18:10:52+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "STARBASE, TX",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2026-12-08",
@@ -23503,7 +23503,7 @@
       "filing_price": "20-23",
       "offering_price": 21.5,
       "current_price": 8.78,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "HOUSTON, TX",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2026-12-06",
@@ -23983,7 +23983,7 @@
       "filing_price": "25-27",
       "offering_price": 26.0,
       "current_price": 26.56,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Philadelphia, PA",
       "location_source": "S-1 principal executive office",
       "lockup_end_date": "2027-06-08",
@@ -24334,7 +24334,7 @@
       "filing_price": "13.5-16.5",
       "offering_price": 13.5,
       "current_price": 12.33,
-      "price_updated": "2026-12-24T18:10:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "KELLOGG, ID",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": null,
@@ -24635,7 +24635,7 @@
       "filing_price": "53-55",
       "offering_price": 60.0,
       "current_price": 64.04,
-      "price_updated": "2026-12-24T18:10:57+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "Broomfield, CO",
       "location_source": "S-1 principal executive office",
       "lockup_end_date": null,
@@ -24781,7 +24781,7 @@
       "filing_price": "20-22",
       "offering_price": 23.0,
       "current_price": 33.73,
-      "price_updated": "2026-12-24T18:00:00+00:00",
+      "price_updated": "2026-12-24T21:00:00+00:00",
       "location": "PALO ALTO, CA",
       "location_source": "SEC submissions metadata",
       "lockup_end_date": "2026-11-30",
@@ -25174,7 +25174,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2118195/000119312526237828/0001193125-26-237828-index.htm"
       },
       "current_price": 8.58,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001628280-26-037044",
@@ -25753,7 +25753,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1925283/000162828026035230/0001628280-26-035230-index.htm"
       },
       "current_price": 27.51,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001104659-26-060835",
@@ -26054,7 +26054,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1898718/000110465926058050/0001104659-26-058050-index.htm"
       },
       "current_price": 12.85,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-224302",
@@ -26358,7 +26358,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526215584/0001193125-26-215584-index.htm"
       },
       "current_price": 23.21,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001628280-26-035214",
@@ -26729,7 +26729,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/0001628280-26-033143-index.htm"
       },
       "current_price": 131.34,
-      "price_updated": "2026-12-24T18:10:01+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001104659-26-057504",
@@ -28942,7 +28942,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1750704/000162828026029373/0001628280-26-029373-index.htm"
       },
       "current_price": 21.98,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-201758",
@@ -31481,7 +31481,7 @@
       },
       "price_range": "16-19",
       "current_price": 10.77,
-      "price_updated": "2026-12-24T18:11:11+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001104659-26-047210",
@@ -32173,7 +32173,7 @@
       },
       "price_range": "12-14",
       "current_price": 22.79,
-      "price_updated": "2026-12-24T18:00:00+00:00"
+      "price_updated": "2026-12-24T19:55:52+00:00"
     },
     {
       "id": "0001193125-26-162601",
@@ -32384,7 +32384,7 @@
       },
       "price_range": "18-21",
       "current_price": 19.31,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-160250",
@@ -32621,7 +32621,7 @@
       },
       "price_range": "25-27",
       "current_price": 27.42,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-161521",
@@ -34760,7 +34760,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/0001193125-26-062362-index.htm"
       },
       "current_price": 12.22,
-      "price_updated": "2026-12-24T18:01:10+00:00"
+      "price_updated": "2026-12-24T20:38:57+00:00"
     },
     {
       "id": "0001193125-26-049767",
@@ -36427,7 +36427,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1696556/000119312526025325/0001193125-26-025325-index.htm"
       },
       "current_price": 13.3,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001628280-26-006068",
@@ -37178,7 +37178,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2080126/000119312526021675/0001193125-26-021675-index.htm"
       },
       "current_price": 23.71,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-039375",
@@ -38261,7 +38261,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2085187/000162828026003358/0001628280-26-003358-index.htm"
       },
       "current_price": 18.82,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001628280-26-005505",
@@ -39053,7 +39053,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026003764/0001628280-26-003764-index.htm"
       },
       "current_price": 151.36,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-030469",
@@ -39378,7 +39378,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2086587/000119312526021630/0001193125-26-021630-index.htm"
       },
       "current_price": 4.15,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-029993",
@@ -40584,7 +40584,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1693736/000162828026001903/0001628280-26-001903-index.htm"
       },
       "current_price": 18.38,
-      "price_updated": "2026-12-24T18:03:34+00:00"
+      "price_updated": "2026-12-24T20:28:27+00:00"
     },
     {
       "id": "0001628280-26-003180",
@@ -41124,7 +41124,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1740604/000162828026001756/0001628280-26-001756-index.htm"
       },
       "current_price": 3.76,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-26-009078",
@@ -42270,7 +42270,7 @@
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2065708/000119312525310538/0001193125-25-310538-index.htm"
       },
       "current_price": 47.88,
-      "price_updated": "2026-12-24T18:10:00+00:00"
+      "price_updated": "2026-12-24T21:00:00+00:00"
     },
     {
       "id": "0001193125-25-316455",
