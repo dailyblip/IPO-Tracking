@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:19:15.583269+00:00",
-  "count": 187,
+  "generated_at": "2026-12-29T20:48:40.456623+00:00",
+  "count": 188,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "Lavenzia Corp",
+      "cik": "0002166689",
+      "filing_id": "s1:0002166689",
+      "form": "S-1",
+      "filed": "2026-12-28",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm",
+      "detected_at": "2026-12-29T20:48:40.456259+00:00",
+      "key": "new_prepricing|s1:0002166689|0002166689|2026-12-28|"
+    },
     {
       "type": "price_range_update",
       "company": "Rezera Inc.",

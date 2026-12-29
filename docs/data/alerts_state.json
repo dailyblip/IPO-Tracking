@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:19:15.583167+00:00",
+  "updated_at": "2026-12-29T20:48:40.456564+00:00",
   "items": {
+    "s1:0002166689": {
+      "id": "s1:0002166689",
+      "cik": "0002166689",
+      "company": "Lavenzia Corp",
+      "form": "S-1",
+      "filed": "2026-12-28",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm"
+    },
     "s1:0002141583": {
       "id": "s1:0002141583",
       "cik": "0002141583",
@@ -1824,6 +1837,13 @@
     }
   },
   "ciks": {
+    "0002166689": {
+      "company": "Lavenzia Corp",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002166689",
+      "last_filed": "2026-12-28",
+      "missing_runs": 0
+    },
     "0002141583": {
       "company": "Rezera Inc.",
       "stage": "pre-pricing",
