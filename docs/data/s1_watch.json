@@ -1,8 +1,55 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:52:59.400745+00:00",
+  "generated_at": "2026-12-29T20:12:29.925651+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "0002166689-26-000003",
+      "company": "Lavenzia Corp",
+      "ticker": "",
+      "cik": "0002166689",
+      "accession_no": "0002166689-26-000003",
+      "form": "S-1",
+      "filed": "2026-12-28",
+      "stage": "Pre-pricing",
+      "priority": "Medium",
+      "price_range": null,
+      "filing_price": null,
+      "ipo_size": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": 4500000,
+      "secondary_offering_shares": null,
+      "people_count": 1,
+      "people": [
+        {
+          "name": "Common Stock",
+          "shares": 100,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": null,
+          "ownership_percent_before": null,
+          "ownership_percent_after": null,
+          "shares_before_ipo": null,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 100
+        }
+      ],
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "1 named beneficial owner disclosed",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm",
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1",
+        "filing_date": "2026-12-28",
+        "accession_no": "0002166689-26-000003",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm"
+      }
+    },
     {
       "id": "0001104659-26-140673",
       "company": "Rezera Inc.",
@@ -1087,61 +1134,6 @@
         "filing_date": "2026-12-11",
         "accession_no": "0001171520-26-000350",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/0001171520-26-000350-index.htm"
-      }
-    },
-    {
-      "id": "0001193125-26-494442",
-      "company": "American Barrick Gold Corp",
-      "ticker": "ABGC",
-      "cik": "0002162540",
-      "accession_no": "0001193125-26-494442",
-      "form": "S-1/A",
-      "filed": "2026-12-11",
-      "stage": "Pre-pricing",
-      "priority": "High",
-      "price_range": "$55.00–$81.00",
-      "filing_price": "$55.00–$81.00",
-      "ipo_size": null,
-      "offering_size_source": null,
-      "offering_size_confidence": null,
-      "primary_offering_shares": null,
-      "secondary_offering_shares": null,
-      "people_count": 1,
-      "people": [
-        {
-          "name": "Barrick",
-          "shares": null,
-          "stanford_university_bio": false,
-          "is_beneficial_owner": true,
-          "holder_type": "Unknown",
-          "ownership_percent": null,
-          "ownership_percent_before": 100.0,
-          "ownership_percent_after": null,
-          "shares_before_ipo": null,
-          "shares_sold_ipo": null,
-          "shares_after_ipo": null
-        }
-      ],
-      "signals": [
-        "Registration statement amended — IPO remains pre-pricing",
-        "1 named beneficial owner disclosed",
-        "Preliminary offering range disclosed at $55.00–$81.00"
-      ],
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm",
-      "ownership_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-11",
-        "accession_no": "0001193125-26-494442",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm"
-      },
-      "filing_price_source": {
-        "source": "SEC EDGAR",
-        "form": "S-1/A",
-        "filing_date": "2026-12-11",
-        "accession_no": "0001193125-26-494442",
-        "file_number": "333-299961",
-        "sec_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm"
       }
     },
     {
@@ -9714,6 +9706,7 @@
       "signals": [
         "Registration statement amended — IPO remains pre-pricing",
         "10 named beneficial owners disclosed",
+        "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",
         "Filing Price carried from SEC registration history dated 2026-07-29",

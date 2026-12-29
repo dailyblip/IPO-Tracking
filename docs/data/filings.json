@@ -1,8 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:01:37.709726+00:00",
+  "generated_at": "2026-12-29T20:12:29.947190+00:00",
   "source": "SEC EDGAR",
   "filings": [
+    {
+      "id": "s1:0002166689",
+      "company": "Lavenzia Corp",
+      "ticker": "",
+      "cik": "0002166689",
+      "accession_no": "0002166689-26-000003",
+      "form": "S-1",
+      "filed": "2026-12-28",
+      "stage": "Pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "offering_size_source": null,
+      "offering_size_confidence": null,
+      "primary_offering_shares": 4500000,
+      "secondary_offering_shares": null,
+      "priority": "Medium",
+      "status": "New",
+      "value": null,
+      "value_label": "—",
+      "people_count": 1,
+      "signals": [
+        "Initial registration statement filed — IPO is pre-pricing",
+        "1 named beneficial owner disclosed",
+        "No preliminary price range or fixed offering price detected yet"
+      ],
+      "people": [
+        {
+          "name": "Common Stock",
+          "shares": 100,
+          "stanford_university_bio": false,
+          "is_beneficial_owner": true,
+          "holder_type": "Individual",
+          "ownership_percent": null,
+          "ownership_percent_before": null,
+          "ownership_percent_after": null,
+          "shares_before_ipo": null,
+          "shares_sold_ipo": null,
+          "shares_after_ipo": 100
+        }
+      ],
+      "ownership_source": {
+        "source": "SEC EDGAR",
+        "form": "S-1",
+        "filing_date": "2026-12-28",
+        "accession_no": "0002166689-26-000003",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm"
+      },
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm"
+    },
     {
       "id": "s1:0002141583",
       "company": "Rezera Inc.",
