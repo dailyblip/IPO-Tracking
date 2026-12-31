@@ -1,7 +1,59 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:22:41.273014+00:00",
+  "updated_at": "2026-12-31T20:34:05.376333+00:00",
   "items": {
+    "s1:0002133022": {
+      "id": "s1:0002133022",
+      "cik": "0002133022",
+      "company": "Oura Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-30",
+      "stage": "pre-pricing",
+      "price_range": "$40.00–$44.00",
+      "filing_price": "$40.00–$44.00",
+      "priority": "High",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/0001628280-26-081480-index.htm"
+    },
+    "s1:0002169250": {
+      "id": "s1:0002169250",
+      "cik": "0002169250",
+      "company": "Baigu Yan Inc.",
+      "form": "S-1",
+      "filed": "2026-12-30",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2169250/000152013826000605/0001520138-26-000605-index.htm"
+    },
+    "s1:0002142104": {
+      "id": "s1:0002142104",
+      "cik": "0002142104",
+      "company": "KAT Construction Services, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-29",
+      "stage": "pre-pricing",
+      "price_range": "$5.00–$7.00",
+      "filing_price": "$5.00–$7.00",
+      "priority": "High",
+      "value": 18000000,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/0001213900-26-133634-index.htm"
+    },
+    "s1:0001996450": {
+      "id": "s1:0001996450",
+      "cik": "0001996450",
+      "company": "DMINT, Inc.",
+      "form": "S-1/A",
+      "filed": "2026-12-29",
+      "stage": "pre-pricing",
+      "price_range": null,
+      "filing_price": null,
+      "priority": "Medium",
+      "value": null,
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm"
+    },
     "s1:0002166689": {
       "id": "s1:0002166689",
       "cik": "0002166689",
@@ -300,19 +352,6 @@
       "priority": "Medium",
       "value": null,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
-    },
-    "s1:0002142104": {
-      "id": "s1:0002142104",
-      "cik": "0002142104",
-      "company": "KAT Construction Services, Inc.",
-      "form": "S-1/A",
-      "filed": "2026-12-02",
-      "stage": "pre-pricing",
-      "price_range": "$5.00–$7.00",
-      "filing_price": "$5.00–$7.00",
-      "priority": "High",
-      "value": 18000000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm"
     },
     "s1:0002166611": {
       "id": "s1:0002166611",
@@ -703,19 +742,6 @@
       "priority": "High",
       "value": 446250000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/0001193125-26-403094-index.htm"
-    },
-    "s1:0002133022": {
-      "id": "s1:0002133022",
-      "cik": "0002133022",
-      "company": "Oura Inc.",
-      "form": "S-1/A",
-      "filed": "2026-09-21",
-      "stage": "pre-pricing",
-      "price_range": "$40.00–$44.00",
-      "filing_price": "$40.00–$44.00",
-      "priority": "High",
-      "value": 2100000000,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/0001193125-26-396051-index.htm"
     },
     "0001628280-26-062794": {
       "id": "0001628280-26-062794",
@@ -1837,6 +1863,34 @@
     }
   },
   "ciks": {
+    "0002133022": {
+      "company": "Oura Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002133022",
+      "last_filed": "2026-12-30",
+      "missing_runs": 0
+    },
+    "0002169250": {
+      "company": "Baigu Yan Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002169250",
+      "last_filed": "2026-12-30",
+      "missing_runs": 0
+    },
+    "0002142104": {
+      "company": "KAT Construction Services, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0002142104",
+      "last_filed": "2026-12-29",
+      "missing_runs": 0
+    },
+    "0001996450": {
+      "company": "DMINT, Inc.",
+      "stage": "pre-pricing",
+      "last_filing_id": "s1:0001996450",
+      "last_filed": "2026-12-29",
+      "missing_runs": 0
+    },
     "0002166689": {
       "company": "Lavenzia Corp",
       "stage": "pre-pricing",
@@ -1996,13 +2050,6 @@
       "stage": "pre-pricing",
       "last_filing_id": "s1:0001838003",
       "last_filed": "2026-12-03",
-      "missing_runs": 0
-    },
-    "0002142104": {
-      "company": "KAT Construction Services, Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002142104",
-      "last_filed": "2026-12-02",
       "missing_runs": 0
     },
     "0002166611": {
@@ -2213,13 +2260,6 @@
       "stage": "priced",
       "last_filing_id": "0001193125-26-403094",
       "last_filed": "2026-09-28",
-      "missing_runs": 0
-    },
-    "0002133022": {
-      "company": "Oura Inc.",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0002133022",
-      "last_filed": "2026-09-21",
       "missing_runs": 0
     },
     "0002124472": {

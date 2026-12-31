@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:22:41.273112+00:00",
-  "count": 188,
+  "generated_at": "2026-12-31T20:34:05.376423+00:00",
+  "count": 190,
   "alerts": [
+    {
+      "type": "new_prepricing",
+      "company": "Baigu Yan Inc.",
+      "cik": "0002169250",
+      "filing_id": "s1:0002169250",
+      "form": "S-1",
+      "filed": "2026-12-30",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1 candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2169250/000152013826000605/0001520138-26-000605-index.htm",
+      "detected_at": "2026-12-31T20:34:05.375904+00:00",
+      "key": "new_prepricing|s1:0002169250|0002169250|2026-12-30|"
+    },
+    {
+      "type": "new_prepricing",
+      "company": "DMINT, Inc.",
+      "cik": "0001996450",
+      "filing_id": "s1:0001996450",
+      "form": "S-1/A",
+      "filed": "2026-12-29",
+      "stage": "pre-pricing",
+      "priority": "Medium",
+      "summary": "New pre-pricing S-1/A candidate entered the researcher queue.",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm",
+      "detected_at": "2026-12-31T20:34:05.375943+00:00",
+      "key": "new_prepricing|s1:0001996450|0001996450|2026-12-29|"
+    },
     {
       "type": "new_prepricing",
       "company": "Lavenzia Corp",
