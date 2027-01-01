@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:30:44.584332+00:00",
+  "updated_at": "2027-01-01T20:31:26.032621+00:00",
   "items": {
     "s1:0002133022": {
       "id": "s1:0002133022",
@@ -1666,19 +1666,6 @@
       "value": 241500000.0,
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2079999/000121390025120076/0001213900-25-120076-index.htm"
     },
-    "s1:0001569744": {
-      "id": "s1:0001569744",
-      "cik": "0001569744",
-      "company": "ConsumerDirect, Inc",
-      "form": "S-1",
-      "filed": "2026-12-17",
-      "stage": "pre-pricing",
-      "price_range": null,
-      "filing_price": null,
-      "priority": "Medium",
-      "value": null,
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm"
-    },
     "s1:0002160342": {
       "id": "s1:0002160342",
       "cik": "0002160342",
@@ -2758,13 +2745,6 @@
       "last_filing_id": "0001213900-25-120076",
       "last_filed": "2025-12-10",
       "missing_runs": 0
-    },
-    "0001569744": {
-      "company": "ConsumerDirect, Inc",
-      "stage": "pre-pricing",
-      "last_filing_id": "s1:0001569744",
-      "last_filed": "2026-12-17",
-      "missing_runs": 1
     }
   }
 }
